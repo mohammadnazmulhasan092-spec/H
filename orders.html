@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>My Orders - Dadar Shop</title>
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>"/>
+</head>
+<body>
+<div class="scroll-progress"></div>
+<div class="toast-container"></div>
+<!-- Topbar -->
+<div class="topbar"><div class="container"><div class="topbar-left"><span>📍 Deliver to: <a href="#">Dhaka</a></span><span class="topbar-divider">|</span><span>📞 Helpline: 16345</span></div><div class="topbar-right"><a href="seller.html">Sell on Dadar Shop</a><span class="topbar-divider">|</span><a href="tracking.html">Track Order</a><span class="topbar-divider">|</span><a href="login.html">Login</a><span class="topbar-divider">|</span><a href="register.html">Register</a></div></div></div>
+<!-- Header -->
+<header class="header"><div class="container"><a href="index.html" class="logo"><div class="logo-icon">D</div><div class="logo-text"><span class="logo-name">Dadar Shop</span><span class="logo-tagline">Your Trusted Online Marketplace</span></div></a><div class="header-search"><div class="search-wrapper"><select class="search-category"><option>All</option><option>Electronics</option><option>Fashion</option></select><input type="text" class="search-input" placeholder="Search products..."/><button class="search-btn" onclick="doSearch(document.querySelector('.search-input').value)">🔍</button></div><div class="search-suggestions"></div></div><div class="header-actions"><div class="header-action-btn" onclick="window.location.href='wishlist.html'"><span>❤️</span><span>Wishlist</span><span class="badge wishlist-count">0</span></div><div class="header-action-btn" onclick="openCart()"><span>🛒</span><span>Cart</span><span class="badge cart-count">0</span></div><div class="account-dropdown-wrapper"><div class="header-action-btn account-btn"><span>👤</span><span>Account</span></div><div class="account-dropdown"><div class="account-dropdown-header"><div class="name">Hello, Guest</div><div class="email">Sign in for the best experience</div></div><div class="account-dropdown-links"><a href="login.html"><i>🔑</i> Login / Register</a><a href="account.html"><i>👤</i> My Account</a><a href="orders.html"><i>📦</i> My Orders</a><a href="wishlist.html"><i>❤️</i> Wishlist</a><a href="tracking.html"><i>🗺️</i> Track Order</a></div></div></div></div></div></header>
+<!-- Navbar -->
+<nav class="navbar"><div class="container"><div class="nav-links"><a href="index.html" class="nav-link">🏠 Home</a><a href="category.html?cat=flash-sale" class="nav-link sale">🔥 Flash Sale</a><a href="categories.html" class="nav-link">📂 All Categories</a><a href="category.html?cat=electronics" class="nav-link">📱 Electronics</a><a href="category.html?cat=fashion" class="nav-link">👗 Fashion</a></div></div></nav>
+
+<section class="page-hero" style="background:linear-gradient(135deg,var(--primary),var(--primary-dark));"><div class="container"><div class="page-hero-content"><h1>📦 My Orders</h1><div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>My Orders</span></div></div></div></section>
+
+<section class="section"><div class="container">
+<div class="empty-state" style="padding:60px 20px;">
+  <div class="empty-icon">📦</div>
+  <div class="empty-title">No orders yet</div>
+  <div class="empty-desc">When you place an order, it will appear here.</div>
+  <a href="categories.html" class="btn btn-primary" style="margin-top:16px;">Start Shopping</a>
+</div>
+</div></section>
+
+<footer class="footer"><div class="container"><div class="footer-bottom"><p class="copyright">© 2025 Dadar Shop. All Rights Reserved.</p></div></div></footer>
+<div class="cart-overlay" onclick="closeCart()"></div>
+<div class="cart-drawer"><div class="cart-drawer-header"><h3>🛒 My Cart (<span class="cart-count">0</span>)</h3><button class="cart-close-btn" onclick="closeCart()">✕</button></div><div class="cart-drawer-body"></div><div class="cart-drawer-footer"><div class="cart-summary-row total"><span>Total:</span><span id="cart-total">৳0</span></div><button class="btn-checkout" onclick="window.location.href='checkout.html'">Proceed to Checkout →</button></div></div>
+<nav class="mobile-nav"><div class="mobile-nav-items"><div class="mobile-nav-item" data-href="index.html"><i>🏠</i><span>Home</span></div><div class="mobile-nav-item" data-href="categories.html"><i>📂</i><span>Categories</span></div><div class="mobile-nav-item" data-href="search.html"><i>🔍</i><span>Search</span></div><div class="mobile-nav-item" onclick="openCart()"><i>🛒</i><span>Cart</span></div><div class="mobile-nav-item active" data-href="account.html"><i>👤</i><span>Account</span></div></div></nav>
+<script src="js/main.js"></script>
+</body>
+</html>
